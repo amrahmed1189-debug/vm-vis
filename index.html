@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>السيرة الذاتية – جورج إلياس</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f3f3f3;
+      color: #222;
+      direction: rtl;
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #ffffff;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #e0e0e0;
+    }
+
+    .header {
+      background: #111111;
+      color: #ffffff;
+      padding: 24px 32px;
+      border-bottom: 3px solid #d4af37;
+      position: relative;
+    }
+
+    .header::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 6px;
+      height: 100%;
+      background: linear-gradient(to bottom, #d4af37, #b58b25);
+    }
+
+    .name {
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 500;
+      color: #f5e0a3;
+      margin-top: 4px;
+    }
+
+    .header-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #f0f0f0;
+    }
+
+    .header-info span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .gold-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #d4af37;
+      display: inline-block;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      padding: 24px 32px 28px;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+        padding: 18px 16px 22px;
+      }
+    }
+
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #111;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title .line {
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(to left, #d4af37, transparent);
+    }
+
+    .section p {
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 4px;
+      text-align: justify;
+    }
+
+    .job-block {
+      margin-bottom: 12px;
+    }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 13.5px;
+      color: #222;
+    }
+
+    .job-meta {
+      font-size: 12px;
+      color: #666;
+      margin-bottom: 4px;
+    }
+
+    ul {
+      list-style: none;
+      padding-right: 0;
+      margin-top: 4px;
+    }
+
+    ul li {
+      position: relative;
+      padding-right: 14px;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 3px;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      right: 0;
+      top: 0;
+      color: #d4af37;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.4;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .pill {
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid #d4af37;
+      background: #fffaf0;
+      color: #333;
+    }
+
+    .print-bar {
+      text-align: center;
+      margin: 10px 0 18px;
+    }
+
+    .print-btn {
+      border: none;
+      background: #111;
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .print-btn span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #d4af37;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .page {
+        box-shadow: none;
+        margin: 0;
+        border-radius: 0;
+      }
+      .print-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <!-- الهيدر -->
+  <div class="header">
+    <div class="name">George Elias – جورج إلياس</div>
+    <div class="title">مدير العرض المرئي وتصميم الإطلالات (VM / Styling Manager)</div>
+    <div class="header-info">
+      <span><span class="gold-dot"></span> الإمارات العربية المتحدة</span>
+      <span><span class="gold-dot"></span> +971 56 231 2063</span>
+      <span><span class="gold-dot"></span> george.elias86@gmail.com</span>
+      <span><span class="gold-dot"></span> linkedin.com/george-elias</span>
+      <span><span class="gold-dot"></span> تاريخ الميلاد: 6 مايو 1986</span>
+      <span><span class="gold-dot"></span> رخصة القيادة: متوفرة</span>
+    </div>
+  </div>
+
+  <div class="content">
+    <!-- العمود الرئيسي: الملخص + الخبرات -->
+    <div>
+      <!-- عني -->
+      <div class="section">
+        <div class="section-title">
+          <span>نبذة عني</span>
+          <span class="line"></span>
+        </div>
+        <p>
+          لدي أكثر من عشر سنوات من العمل في قطاع الأزياء والتجزئة. خلال هذه الفترة اكتسبت خبرة متنوعة في
+          مجال العرض المرئي (Visual Merchandising) بالإضافة إلى تصميم الإطلالات (Styling) وتصميم الأزياء.
+          عملت مع علامات تجارية كبرى، كما نجحت في إنشاء وإنجاز علامتي التجارية الخاصة عبر الإنترنت، مما أكسبني
+          مهارات متعددة في إدارة الأعمال، والانفتاح الذهني، والعمل بروح الفريق، إلى جانب الإبداع العالي والقدرة
+          على التكيّف مع بيئات عمل مختلفة.
+        </p>
+      </div>
+
+      <!-- الخبرة العملية -->
+      <div class="section">
+        <div class="section-title">
+          <span>الخبرة العملية</span>
+          <span class="line"></span>
+        </div>
+
+        <!-- VM Manager – Apparel Group -->
+        <div class="job-block">
+          <div class="job-title">مدير العرض المرئي – Apparel Group – الإمارات</div>
+          <div class="job-meta">BHPC | HACKETT | 6th Street | BCBG | FS – من 2020 حتى الآن</div>
+          <ul>
+            <li>تطوير وتنفيذ استراتيجيات العرض المرئي بما يتماشى مع إرشادات العلامة التجارية والأهداف التجارية للمجموعة.</li>
+            <li>قيادة وتوجيه فريق من منسقي العرض المرئي، وتقديم الدعم والإرشاد لضمان تحقيق معايير عالية في العرض البصري.</li>
+            <li>الإشراف على تصميم وتخطيط عروض المتاجر، وضمان أن تكون جذابة بصرياً وأن تعرض المنتجات بأفضل أسلوب.</li>
+            <li>تحسين مخططات المساحات ومسار حركة العملاء لتعزيز تجربة التسوق وتعظيم فرص البيع.</li>
+            <li>إدارة وتنفيذ العروض الموسمية والترويجية (Seasonal & Promotional Displays) بما يدعم الخطط التسويقية.</li>
+            <li>الحفاظ على اتساق المعايير البصرية في جميع الفروع وضمان تطبيقها بشكل صحيح.</li>
+            <li>التعاون مع الفرق الأخرى (تسويق، شراء، عمليات) وتحليل الاتجاهات (Trends) لمواكبة أحدث صيحات الأزياء والعرض.</li>
+          </ul>
+        </div>
+
+        <!-- Fashion Designer / Stylist / Business Owner – Not a Number -->
+        <div class="job-block">
+          <div class="job-title">مصمم أزياء، ستايلست، وصاحب عمل – Store Not a Number</div>
+          <div class="job-meta">مقر المتجر في هولندا – من 2015 حتى الآن – www.notanumber.store</div>
+          <ul>
+            <li>إدارة عملية التصميم من مرحلة الفكرة وحتى الإطلالة النهائية.</li>
+            <li>اختيار الأقمشة والإكسسوارات والعناصر المكملة لكل مجموعة.</li>
+            <li>إنشاء سكيتشات (رسومات) للمنتجات وتقديمها كمراجع لتطوير المنتجات وخطوط الإنتاج.</li>
+            <li>التعاون مع المصممين التقنيين لضمان دقة حزم التطوير (Development Packages).</li>
+            <li>مراجعة العينات والتصاميم النهائية من حيث القصّة، الملاءمة، والأسلوب قبل الإطلاق.</li>
+          </ul>
+        </div>
+
+        <!-- Visual Commercial – ZARA -->
+        <div class="job-block">
+          <div class="job-title">Visual Commercial – ZARA (Inditex)</div>
+          <div class="job-meta">متجر أوتريخت – هولندا</div>
+          <ul>
+            <li>موظف دائم في متجر أوتريخت مع التركيز على تحقيق الأهداف الرقمية المرتبطة بالصورة التجارية للمتجر.</li>
+            <li>ضمان التطبيق الصحيح لمعايير العرض المرئي مع مراعاة سلوك العملاء واحتياجاتهم.</li>
+            <li>تنفيذ خطط العمل التجارية انطلاقاً من تحليل المنتجات والأرقام ومؤشرات الأداء.</li>
+            <li>تنظيم ورش العمل والتجارب التجارية (Pilot & Workshops) ضمن خطة تجارية متكاملة.</li>
+            <li>متابعة دوران البضاعة وتنظيم عمليات التحويل، والمعالجات المركزية، والتعامل مع عيوب التصنيع ومشاكل الجودة.</li>
+            <li>المشاركة في التخطيط لافتتاحات وتجديدات المساحات التجارية لزيادة الربحية.</li>
+            <li>طلب ومتابعة الاستخدام الصحيح للأدوات التجارية مثل الملصقات والهناجر والحوامل.</li>
+            <li>الإشراف على التنفيذ السليم لمعايير المتجر وتدريب الزملاء ذوي الإمكانات العالية للمستقبل.</li>
+          </ul>
+        </div>
+
+        <!-- Visual Merchandiser Head – Tommy Hilfiger & Calvin Klein -->
+        <div class="job-block">
+          <div class="job-title">رئيس قسم العرض المرئي – Tommy Hilfiger &amp; Calvin Klein</div>
+          <div class="job-meta">دبي والشرق الأوسط – فبراير 2011 حتى مارس 2018</div>
+          <ul>
+            <li>اقتراح مفاهيم إبداعية للعروض البصرية، الواجهات، وتنسيق المنتجات داخل المتاجر.</li>
+            <li>تصميم وتنسيق الأثاث والعناصر البصرية للعلامات الداخلية (In-house Brands).</li>
+            <li>إعداد ميزانية العرض المرئي، ووضع الاستراتيجية والخطط السنوية.</li>
+            <li>إجراء زيارات دورية للمتاجر والتنسيق مع فرق المتاجر لتنفيذ المعايير البصرية.</li>
+            <li>تدريب وتوعية فرق المتاجر بأهمية العرض المرئي وتأثيره على المبيعات وصورة العلامة.</li>
+          </ul>
+        </div>
+
+        <!-- Visual Merchandising Manager – Nike -->
+        <div class="job-block">
+          <div class="job-title">مدير العرض المرئي – Nike</div>
+          <div class="job-meta">دبي والشرق الأوسط – ديسمبر 2008 حتى يناير 2011</div>
+          <ul>
+            <li>زيارة وتنفيذ العرض المرئي بشكل منتظم في جميع المتاجر ونقاط البيع المهمة (Shop-in-Shop).</li>
+            <li>تنظيم عملية العرض المرئي في الافتتاحات الجديدة وضمان جاهزية المتجر في الوقت المحدد.</li>
+            <li>إعداد تقارير زيارات أسبوعية للإدارة حول حالة العرض المرئي في المتاجر.</li>
+            <li>طلب وترتيب المواد الخاصة بالواجهات والعروض داخل المتجر لكل فرع.</li>
+            <li>قيادة ودعم الأنشطة والفعاليات التسويقية المهمة في المنطقة.</li>
+            <li>إعداد ميزانية العرض المرئي بشكل ربع سنوي ومتابعة الإنفاق بما يدعم الأهداف التجارية.</li>
+          </ul>
+        </div>
+
+        <!-- In-store VM – H&M -->
+        <div class="job-block">
+          <div class="job-title">In-store Visual Merchandiser – H&amp;M</div>
+          <div class="job-meta">دبي والشرق الأوسط – مايو 2004 حتى سبتمبر 2008</div>
+          <ul>
+            <li>المشاركة الفاعلة في مهام المبيعات اليومية داخل المتجر.</li>
+            <li>التعامل مع العملاء وتحويل الزائرين إلى مشترين فعليين.</li>
+            <li>تحقيق الأهداف البيعية اليومية بالعمل مع الفريق.</li>
+            <li>ترتيب وعرض البضائع الجديدة وإعادة ترتيب المتجر بشكل يومي.</li>
+            <li>التعامل مع المهام الإدارية الأساسية المرتبطة بالمتجر.</li>
+          </ul>
+        </div>
+
+        <!-- تصميم أزياء – تدريب -->
+        <div class="job-block">
+          <div class="job-title">متدرب تصميم أزياء – Mija Mode – Huis in de Steiger</div>
+          <div class="job-meta">ألميره – هولندا | 2017 – 2018</div>
+          <ul>
+            <li>التدريب في أتيليه خاص لفترة تزيد عن عام، كجزء من متطلبات الدراسة في Amsterdam Fashion Institute.</li>
+            <li>المشاركة في تنفيذ تصاميم حقيقية، والتعرّف على دورة الإنتاج داخل الأتيليه من الفكرة حتى المنتج النهائي.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- العمود الجانبي: التعليم، المهارات، اللغات، الدورات، الهوايات -->
+    <div>
+      <!-- التعليم -->
+      <div class="section">
+        <div class="section-title">
+          <span>التعليم</span>
+          <span class="line"></span>
+        </div>
+        <p><strong>HBO – تصميم الأزياء وتقنية المنسوجات</strong></p>
+        <p>Amsterdam Fashion Institute – أمستردام – 2015 حتى 2019</p>
+        <br />
+        <p><strong>MBO – تصميم الأزياء والتنسيق (Fashion Design & Styling)</strong></p>
+        <p>Esmod University – دبي – 2012 حتى 2014</p>
+        <ul>
+          <li>تعلّم متابعة عروض الأزياء وقراءة المجلات المتخصصة لاكتشاف الاتجاهات (Trends) وتحليل لوحات الألوان والنقشات لكل موسم.</li>
+          <li>الرسم اليدوي للتصاميم، وإنشاء رسومات تقنية للإنتاج، والتعامل مع المشتريين بوعي تسويقي.</li>
+          <li>التعرّف على مفاهيم الاستدامة وإعادة التدوير وإعادة الاستخدام الإبداعي (Upcycling).</li>
+          <li>إنشاء التوجهات، المفاهيم، ولوحات المزاج (Mood Boards) للمجموعات.</li>
+        </ul>
+      </div>
+
+      <!-- اللغات -->
+      <div class="section">
+        <div class="section-title">
+          <span>اللغات</span>
+          <span class="line"></span>
+        </div>
+        <p>الهولندية</p>
+        <p>الإنجليزية</p>
+        <p>الفرنسية</p>
+        <p>العربية</p>
+      </div>
+
+      <!-- المهارات -->
+      <div class="section">
+        <div class="section-title">
+          <span>المهارات</span>
+          <span class="line"></span>
+        </div>
+        <div class="pill-list">
+          <span class="pill">التواصل الفعّال</span>
+          <span class="pill">إدارة الوقت</span>
+          <span class="pill">الإبداع</span>
+          <span class="pill">متابعة اتجاهات الموضة</span>
+          <span class="pill">InDesign</span>
+          <span class="pill">Microsoft</span>
+          <span class="pill">تصميم الأزياء</span>
+          <span class="pill">تخطيط المساحات والتجزئة</span>
+          <span class="pill">العمل ضمن فريق</span>
+          <span class="pill">العروض البصرية التجارية</span>
+        </div>
+      </div>
+
+      <!-- الدورات والتدريب -->
+      <div class="section">
+        <div class="section-title">
+          <span>الدورات والتدريب</span>
+          <span class="line"></span>
+        </div>
+        <ul>
+          <li>Visual Merchandising &amp; Styling Techniques – H&amp;M – السويد.</li>
+          <li>برامج تدريبية في H&amp;M – Alshaya – الكويت.</li>
+          <li>Nike – أمستردام وبرلين.</li>
+          <li>Tommy Hilfiger – أمستردام (6 مرات)، إيطاليا، مالطا، دبي (VM Academy).</li>
+          <li>Hackett London – تدريب موسمي.</li>
+        </ul>
+      </div>
+
+      <!-- الهوايات -->
+      <div class="section">
+        <div class="section-title">
+          <span>الهوايات</span>
+          <span class="line"></span>
+        </div>
+        <ul>
+          <li>الرسم والتخطيط (Sketching).</li>
+          <li>السفر.</li>
+          <li>تنسيق النباتات بطرق فنية.</li>
+          <li>الحياكة والخياطة.</li>
+          <li>العمل التطوعي لحماية الحيوانات الضالة.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="print-bar">
+  <button class="print-btn" onclick="window.print()">
+    <span></span> طباعة / حفظ كملف PDF
+  </button>
+</div>
+
+</body>
+</html>
